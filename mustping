@@ -1,0 +1,184 @@
+# Privacy Policy for MustPing
+
+**Last updated:** July 2026
+
+## Introduction
+
+MustPing ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how the MustPing Android application collects, uses, and protects your information.
+
+By using MustPing, you agree to the practices described in this Privacy Policy.
+
+---
+
+## Information We Collect
+
+MustPing is designed to monitor notifications on your device based on rules that you create. To provide this functionality, the app may access the following information.
+
+### Notification Data
+
+With your explicit permission, MustPing reads notifications posted on your Android device.
+
+Notification data may include:
+* Application name
+* Package name
+* Sender name
+* Conversation or channel name
+* Notification title
+* Notification message content
+* Notification timestamp
+
+This information is processed solely to determine whether it matches rules created by you.
+
+### Google Account Information
+
+If you choose to sign in with Google, we may receive:
+* Your Google account email address
+* Your display name
+* Your profile photo (if available)
+* A Google authentication token used for secure login
+
+Your Google password is **never** accessible to MustPing.
+
+### Subscription Information
+
+If you purchase a premium subscription through Google Play Billing, Google provides us with purchase status information necessary to:
+* Verify your subscription
+* Unlock premium features
+* Restore purchases
+
+MustPing does **not** collect or store your payment card information. All payments are processed securely by Google Play.
+
+---
+
+## Information We Do NOT Collect
+
+MustPing does **not** collect:
+* SMS messages
+* Phone call history
+* Contacts
+* Photos, videos, or files
+* Location data
+* Microphone recordings or camera images
+* Browser history
+
+Unless explicitly stated by Android permissions that you grant.
+
+---
+
+## How Your Information Is Used
+
+Your information is used only to:
+* Match incoming notifications against your configured rules
+* Trigger alerts and alarms
+* Display notification history
+* Allow acknowledgement tracking
+* Synchronize premium status
+* Authenticate your account
+* Improve app reliability and fix bugs
+
+---
+
+## Local Storage
+
+Most notification data and user-created rules are stored locally on your device. 
+
+Depending on future features that you enable, optional cloud backup may store your exported rules or settings.
+
+---
+
+## Permissions Required
+
+### Notification Permission
+MustPing requires the Android **Notification Listener** permission. This permission allows the app to:
+* Read notification metadata and text
+* Determine the application that generated the notification
+
+This permission is required for the core functionality of MustPing. MustPing never sends notification contents to third parties for advertising or marketing purposes.
+
+### Battery Optimization Permission
+MustPing may request exclusion from Android battery optimization. This allows the app to:
+* Detect notifications reliably
+* Trigger alarms immediately
+* Continue monitoring while the device is idle
+
+Granting this permission is optional but highly recommended.
+
+---
+
+## Data Sharing
+
+* We do **not** sell your personal information.
+* We do **not** share your notification data with advertisers.
+* Information may only be shared with **Firebase Authentication** (for Google Sign-In), **Google Play Billing** (for subscription verification), or when required by applicable law.
+
+---
+
+## Third-Party Services
+
+MustPing may use the following services:
+* Firebase Authentication
+* Google Sign-In
+* Google Play Billing
+* Google Play Services
+
+These services are governed by their own respective privacy policies.
+
+---
+
+## Data Security & Retention
+
+### Security
+We implement reasonable technical measures to protect your information, including secure authentication, encrypted communication where applicable, and local storage protections provided by Android. However, no electronic storage method is completely secure.
+
+### Retention
+Notification history is retained only until you delete it, uninstall the application, or future automated backup settings remove it. Google account information is retained only as necessary to maintain authentication.
+
+---
+
+## Your Rights
+
+You may at any time:
+* Delete notification history or your custom rules
+* Sign out of your Google account
+* Revoke notification permissions
+* Uninstall MustPing
+
+---
+
+## Children's Privacy
+
+MustPing is not intended for children under the age of 13. We do not knowingly collect personal information from children.
+
+---
+
+## Changes to This Policy
+
+This Privacy Policy may be updated from time to time. Material changes will be reflected by updating the "Last updated" date at the top of this page.
+
+---
+
+## Contact Us
+
+If you have any questions or concerns regarding this Privacy Policy, please contact:
+
+* **Developer:** Harsh Jaiswal
+* **Email:** harshjaiswal9450@gmail.com
+
+---
+
+## Google Play Data Safety Summary
+
+MustPing may collect or process the following data types:
+
+| Data Type | Collected | Shared | Purpose |
+| :--- | :--- | :--- | :--- |
+| **Email Address** | Yes | No | Google Sign-In & Authentication |
+| **User Name** | Yes | No | Google Sign-In & Personalization |
+| **Notification Content** | Processed Locally | No | App Functionality (Core feature execution) |
+| **Purchase Information** | Yes | No | Subscription Verification |
+
+> **Note:** Notification data is processed strictly locally to provide the application's core functionality and is **never** used for advertising or marketing purposes.
+
+---
+
+Thank you for using **MustPing**.
